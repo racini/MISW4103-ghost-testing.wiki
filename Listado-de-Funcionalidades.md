@@ -28,4 +28,7 @@
 | Listar  Members   |  Lista todos los members   |  Members    |       |<ul><li>First</li><li>Second</li></ul>|
 | Filtart  Members   |  Muchos filtros   |  Members    |       |<ul><li>First</li><li>Second</li></ul>|
 | Importar  Members   |  Lista todos los members   |  Members    |       |<ul><li>First</li><li>Second</li></ul>|
+| Exportar  Members   |  Exportar todos los members   |  Members    |       |<ul><li>First</li><li>Second</li></ul>|
+| Cerar  Member   |  Crear un miembro   |  Members    |       |<ul><li>First</li><li>Second</li></ul>|
+| Ver como  Member   |Ver la pagina web como un miembro   |  Members    |       |<ul><li>First</li><li>Second</li></ul>|
 
