@@ -4,12 +4,13 @@
 | Crear tags   |  Crear tags   |  NA    |       |<ul><li>First</li><li>Second</li></ul>|Angel|
 | Editar  Member   |  Editar un miembro   |  Members    |       |<ul><li>First</li><li>Second</li></ul>|Angel|
 | Editar tag   |  Editar tags   |  tags    |       |<ul><li>First</li><li>Second</li></ul>|Angel|
-
-
+| Importar  Members   |  Importar miembros desde un csv   | Members    |       |<ul><li>First</li><li>Second</li></ul>|Angel|
 |  Crear post   | Crear post usando un editor   |  NA    |       |<ul><li>First</li><li>Second</li></ul>|Jairo|
 |  Publish post   |  Publicar post  |  NA    |       |<ul><li>First</li><li>Second</li></ul>|Jairo|
 |  Crear page   |  Publicar pagina web   |  NA    |       |<ul><li>First</li><li>Second</li></ul>|Jairo|
 |  Publish page   |  Publicar pagina web   |  NA    |       |<ul><li>First</li><li>Second</li></ul>|Jairo|
+|  Sign Up   |  Registrarse en la pagina web  |  NA    |       |<ul><li>First</li><li>Second</li></ul>|Jairo|
+
 
 
 |  Registro de usuario primera vez    | Permite el registro de primera vez       |      |       |<ul><li>First</li><li>Second</li></ul>||
@@ -34,8 +35,7 @@
 |  Listar tags   |  Publicar pagina web   |  Tags    |       |<ul><li>First</li><li>Second</li></ul>||
 |  filtrar tags   |  Publicar pagina web   |  Tags    |       |<ul><li>First</li><li>Second</li></ul>||
 | Listar  Members   |  Lista todos los members   |  Members    |       |<ul><li>First</li><li>Second</li></ul>||
-| Filtart  Members   |  Muchos filtros   |  Members    |       |<ul><li>First</li><li>Second</li></ul>||
-| Importar  Members   |  Lista todos los members   |  Members    |       |<ul><li>First</li><li>Second</li></ul>||
+| Filtrar  Members   |  Muchos filtros   |  Members    |       |<ul><li>First</li><li>Second</li></ul>||
 | Exportar  Members   |  Exportar todos los members   |  Members    |       |<ul><li>First</li><li>Second</li></ul>||
 | Ver como  Member   |Ver la pagina web como un miembro   |  Members    |       |<ul><li>First</li><li>Second</li></ul>||
 
