@@ -10,9 +10,6 @@
 |  Crear page   |  Publicar pagina web   |  NA    |       |<ul><li>First</li><li>Second</li></ul>|Jairo|
 |  Publish page   |  Publicar pagina web   |  NA    |       |<ul><li>First</li><li>Second</li></ul>|Jairo|
 |  Sign Up   |  Registrarse en la pagina web  |  NA    |       |<ul><li>First</li><li>Second</li></ul>|Jairo|
-
-
-
 |  Registro de usuario primera vez    | Permite el registro de primera vez       |      |       |<ul><li>First</li><li>Second</li></ul>||
 |  Setup done    |  muestra acciones que se peuden hacer     |  Setup done     |       |<ul><li>First</li><li>Second</li></ul>||
 |  Login    | Entra a la pagina      |  Sign In     |       |<ul><li>First</li><li>Second</li></ul>||
