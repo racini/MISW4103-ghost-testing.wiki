@@ -1,4 +1,4 @@
-| Título      | Descripción | Título de la página | Link | Escenarios de prueba |
+| Título      | Descripción | Título de la página | Link | Escenarios de prueba | Responsable |
 | ----------- | ----------- |----------- | ----------- |  ----------- |
 |  Registro de usuario primera vez    | Permite el registro de primera vez       |      |       |<ul><li>First</li><li>Second</li></ul>|
 |  Setup done    |  muestra acciones que se peuden hacer     |  Setup done     |       |<ul><li>First</li><li>Second</li></ul>|
