@@ -2,11 +2,11 @@
 
 | ID | Título      | Descripción | Título de la página | Link | Escenarios de prueba | Responsable |
 |----| ----------- | ----------- |----------- | ----------- |  ----------- |   ----------- |
-|F001| Crear  Member   |  Crear un miembro   |  Members    |       |<ul><li>First</li><li>Second</li></ul>|Angel|
-|F002| Crear tags   |  Crear tags   |  NA    |       |<ul><li>First</li><li>Second</li></ul>|Angel|
-|F003| Editar  Member   |  Editar un miembro   |  Members    |       |<ul><li>First</li><li>Second</li></ul>|Angel|
-|F004| Editar tag   |  Editar tags   |  tags    |       |<ul><li>First</li><li>Second</li></ul>|Angel|
-|F005| Importar  Members   |  Importar miembros desde un csv   | Members    |       |<ul><li>First</li><li>Second</li></ul>|Angel|
+|F001| Crear  Member   |  Crear un miembro   |  Members    |       |<ul><li>PE001</li><li>PE002</li></ul>|Angel|
+|F002| Crear tags   |  Crear tags   |  NA    |       |<ul><li>PE003</li><li>PE004</li></ul>|Angel|
+|F003| Editar  Member   |  Editar un miembro   |  Members    |       |<ul><li>PE005</li><li>PE006</li></ul>|Angel|
+|F004| Editar tag   |  Editar tags   |  tags    |       |<ul><li>PE007</li><li>PE008</li></ul>|Angel|
+|F005| Importar  Members   |  Importar miembros desde un csv   | Members    |       |<ul><li>PE009</li><li>PE010</li></ul>|Angel|
 |F006|  Crear post   | Crear post usando un editor   |  NA    |       |<ul><li>First</li><li>Second</li></ul>|Jairo|
 |F007|  Publish post   |  Publicar post  |  NA    |       |<ul><li>First</li><li>Second</li></ul>|Jairo|
 |F008|  Crear page   |  Publicar pagina web   |  NA    |       |<ul><li>First</li><li>Second</li></ul>|Jairo|
