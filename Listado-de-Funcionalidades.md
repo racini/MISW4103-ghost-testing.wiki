@@ -1,4 +1,6 @@
 [Inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/a_racini_uniandes_edu_co/Eb0zUvhDIBVEphljXywhmFkBU8PexRqd7yexYDlnlubEYw?e=htrCmb)
+<br>
+[Modelo UML de clases](Diagram-de-clases-UML)
 
 | ID | Título      | Descripción | Título de la página | Link | Escenarios de prueba | Responsable |
 |----| ----------- | ----------- |----------- | ----------- |  ----------- |   ----------- |
