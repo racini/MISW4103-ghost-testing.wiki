@@ -1,1 +1,1 @@
-![class-diagram (4)](https://github.com/racini/MISW4103-ghost-testing/assets/10744050/cc8202cb-c782-42c2-aeb1-0cef0d68c641)
+![modelo_de_dominio](https://github.com/racini/MISW4103-ghost-testing/assets/10744050/eadbcbae-d736-404c-98d1-1df55358b328)
